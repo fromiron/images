@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="558" viewBox="0 0 1000 558" role="img" aria-labelledby="t d">
+<title id="t">Corral R1: a first turn fits and a saved checkpoint survives restart</title>
+<desc id="d">Native SDK and real Corral server, synthetic 16k model, 8,000-token input limit. Baseline: preflight estimated 10,831 and sent no request. Fixed: dispatched 5,862 estimated tokens. Turn 3 wrote one verified checkpoint; after server restart turn 4 used it without summarizing again.</desc>
+<rect width="1000" height="558" fill="#f9fafb"/>
+<g font-family="system-ui, Noto Sans, sans-serif" fill="#17212b">
+<text x="46" y="51" font-size="16" letter-spacing="2" fill="#546575">CORRAL / WORK ORDER R1</text>
+<text x="46" y="92" font-size="34" font-weight="650">One turn fits. Its checkpoint survives restart.</text>
+<text x="46" y="123" font-size="16" fill="#495867">16K model profile · 8,000-token input ceiling · 256 unrelated files · real server, simulated model</text>
+<path d="M46 146H954" stroke="#cfdae2"/>
+<text x="46" y="179" font-size="16" font-weight="650">First turn</text>
+<text x="46" y="222" font-size="16">Before · preflight</text><text x="46" y="272" font-size="16">After · dispatched</text>
+<path d="M254 202V289M468 202V289M896 202V289" stroke="#d9e1e7"/>
+<rect x="254" y="207" width="580" height="20" rx="4" fill="#c07641"/>
+<rect x="254" y="257" width="314" height="20" rx="4" fill="#296a76"/>
+<line x1="682" x2="682" y1="189" y2="290" stroke="#1a2734" stroke-dasharray="4 4" stroke-width="2"/>
+<text x="682" y="181" font-size="13" text-anchor="middle" fill="#39485a">INPUT CEILING</text>
+<text x="843" y="223" font-size="16" font-weight="650">10,831</text><text x="578" y="273" font-size="16" font-weight="650">5,862</text>
+<g font-size="13" fill="#536476" text-anchor="middle">
+<text x="254" y="310">0</text><text x="468" y="310">4,000</text><text x="682" y="310">8,000</text><text x="896" y="310">12,000</text>
+</g>
+<text x="46" y="345" font-size="15" fill="#465968">Before: no provider call. After: same user request; all 37 discoverable skills retain their read paths.</text>
+<path d="M46 364H954" stroke="#cfdae2"/>
+<text x="46" y="397" font-size="18" font-weight="650">Verified follow-up</text>
+<g font-size="14" fill="#52616f"><text x="46" y="431">TURN 1</text><text x="252" y="431">TURN 2</text><text x="464" y="431">TURN 3</text><text x="738" y="431">TURN 4 · AFTER RESTART</text></g>
+<g font-size="22" font-weight="600"><text x="46" y="463">5,862</text><text x="252" y="463">6,485</text><text x="464" y="463">4,702 + 5,987</text><text x="738" y="463">6,573</text></g>
+<g font-size="15" fill="#4a5b69"><text x="46" y="489">turn request</text><text x="252" y="489">turn request</text><text x="464" y="489">checkpoint + turn</text><text x="738" y="489">no new summary</text></g>
+<text x="46" y="532" font-size="13" fill="#596b7b">Token figures are Corral input estimates per request, not billed usage. Baseline: develop 910e2ee.</text>
+</g></svg>
